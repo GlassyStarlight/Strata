@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "strata",
+	"version": "${version}",
+	"name": "Strata",
+	"description": "Strata introduces geological stress and rock burst mechanics to Minecraft. Explore the underground carefully, as deep mining can awaken the pressure hidden within the earth.",
+	"authors": [
+		"GlassyStarlight"
+	],
+	"contact": {
+	},
+	"license": "MIT",
+	"icon": "assets/strata/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.glassystarlight.strata.Strata"
+		],
+		"client": [
+			"com.glassystarlight.strata.client.StrataClient"
+		],
+		"fabric-datagen": [
+			"com.glassystarlight.strata.client.StrataDataGenerator"
+		]
+	},
+	"mixins": [
+		"strata.mixins.json",
+		{
+			"config": "strata.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

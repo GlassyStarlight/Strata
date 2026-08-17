@@ -1,0 +1,28 @@
+{
+  "description": {
+    "translate": "enchantment.strata.gentle"
+  },
+  "supported_items": "#strata:enchantable/gentle_allowed",
+  "primary_items": "#strata:enchantable/gentle_allowed",
+  "weight": 1,
+  "max_level": 3,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 21,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 1,
+  "slots": [
+    "mainhand",
+    "offhand",
+    "armor",
+    "head",
+    "chest",
+    "feet",
+    "legs"
+  ],
+  "effects": {}
+}
