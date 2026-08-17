@@ -1,0 +1,19 @@
+{
+  "strata.configuration.title": "Strata 配置",
+  "strata.configuration.section.strata.common.toml": "Strata 配置",
+  "strata.configuration.section.strata.common.toml.title": "Strata 配置",
+  "strata.configuration.rockBurstProbability": "岩爆触发概率",
+  "strata.configuration.rockBurstProbability.tooltip": "应力超过承载后岩爆触发的概率 (0.0~1.0)，默认 0.45",
+  "strata.configuration.narrowCollapseProbability": "脚下塌陷概率",
+  "strata.configuration.narrowCollapseProbability.tooltip": "开放空间中玩家脚下塌方下落的概率 (0.0~1.0)，默认 0.25",
+
+  "enchantment.strata.gentle": "轻柔",
+  "enchantment.strata.gentle.desc": "穿戴轻柔附魔可避免或减轻岩爆/坍塌。\nⅢ：完全免疫（不触发、方块不破坏、伤害清零）\nⅡ：减少 50% 破坏方块、75% 伤害\nⅠ：减少 25% 破坏方块、50% 伤害\n注：不能免疫窒息伤害。",
+
+  "death.attack.strata.rock_burst_moving": "%1$s在逃离岩爆时被压死",
+  "death.attack.strata.rock_burst_moving.player": "%1$s在逃离岩爆时被压死",
+  "death.attack.strata.rock_burst_still": "%1$s被岩爆压死",
+  "death.attack.strata.rock_burst_still.player": "%1$s被岩爆压死",
+  "death.attack.strata.rock_burst_narrow": "%1$s被岩爆压死",
+  "death.attack.strata.rock_burst_narrow.player": "%1$s被岩爆压死"
+}

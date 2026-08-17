@@ -1,0 +1,19 @@
+{
+  "strata.configuration.title": "Strata Configs",
+  "strata.configuration.section.strata.common.toml": "Strata Configs",
+  "strata.configuration.section.strata.common.toml.title": "Strata Configs",
+  "strata.configuration.rockBurstProbability": "Rock Burst Probability",
+  "strata.configuration.rockBurstProbability.tooltip": "Probability (0.0~1.0) that a rock burst triggers when stress exceeds stability. Default 0.45.",
+  "strata.configuration.narrowCollapseProbability": "Collapse Probability",
+  "strata.configuration.narrowCollapseProbability.tooltip": "Probability (0.0~1.0) that the ground collapses beneath an exposed player. Default 0.25.",
+
+  "enchantment.strata.gentle": "Gentle",
+  "enchantment.strata.gentle.desc": "Reduces or prevents rock bursts and collapses.\nIII: Full immunity (no trigger, no block destruction, no damage)\nII: -50% blocks destroyed, -75% damage\nI: -25% blocks destroyed, -50% damage\nNote: Does not prevent suffocation damage.",
+
+  "death.attack.strata.rock_burst_moving": "%1$s was crushed while fleeing a rock burst",
+  "death.attack.strata.rock_burst_moving.player": "%1$s was crushed while fleeing a rock burst caused by %2$s",
+  "death.attack.strata.rock_burst_still": "%1$s was crushed by a rock burst",
+  "death.attack.strata.rock_burst_still.player": "%1$s was crushed by a rock burst caused by %2$s",
+  "death.attack.strata.rock_burst_narrow": "%1$s was crushed by a rock burst",
+  "death.attack.strata.rock_burst_narrow.player": "%1$s was crushed by a rock burst caused by %2$s"
+}
